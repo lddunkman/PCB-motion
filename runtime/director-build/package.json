@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "dependencies": {
+    "esbuild": "0.28.1"
+  },
+  "name": "pcb-motion-director-build"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "PCB Motion"
+  short_description: "把嘉立创或 KiCad 工程做成二维走线与三维贴装视频"
+  default_prompt: "用 $pcb-motion 把这块 PCB 做成 40 秒以内的展示视频。先核对工程和安装面，保留 GPT-6.3 Astra 片尾，只输出画面。"

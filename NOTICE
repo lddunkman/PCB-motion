@@ -1,0 +1,13 @@
+PCB Motion
+Copyright 2026 PCB Motion contributors
+
+This product includes modified portions of Silk Reel by its contributors,
+licensed under the Apache License, Version 2.0. Their source license is
+retained at scripts/director/silkreel/LICENSE. The local changes adapt scene
+data, component placement, model handling and rendering to PCB Motion.
+
+This product includes sexpdata 1.0.2.
+Copyright (c) 2012 Takafumi Arakaki
+Copyright (c) 2019, Joshua Boyd 'jd-boyd'
+The original BSD 2-Clause notices are retained in scripts/sexpdata.py
+and scripts/sexpdata.LICENSE.

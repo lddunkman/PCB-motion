@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.epro binary
+*.mp4 binary
+*.jpg binary
+# Keep the generated CAD export and upstream source formatting intact.
+examples/demo.step text eol=lf linguist-generated=true -whitespace
+scripts/director/silkreel/** linguist-vendored=true -whitespace
+scripts/sexpdata.py linguist-vendored=true

@@ -125,4 +125,3 @@ python scripts/motion.py work/capture/current.pcb.json --auto-plan --explode-lay
 ## 许可
 
 新增代码采用 [Apache-2.0](LICENSE)。项目包含修改过的 [Silk Reel](https://github.com/hridaya423/silkreel) 源码和 BSD-2-Clause 的 sexpdata。保留 [NOTICE](NOTICE) 及[第三方许可说明](THIRD_PARTY_NOTICES.md)。Astra 片尾是项目自选画面，不代表 OpenAI 官方出品、背书或模型版本证明。图形标识的使用请参阅 [OpenAI 品牌指南](https://openai.com/brand/)。运行时的 [Remotion](https://www.remotion.dev/docs/license) 等软件各自适用其许可，使用前请核对。
-

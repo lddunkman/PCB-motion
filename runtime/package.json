@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "dependencies": {
+    "node-win-x64": "22.24.0",
+    "silk-reel": "0.1.0",
+    "occt-import-js": "0.0.23"
+  },
+  "name": "pcb-motion-runtime"
+}
