@@ -1,14 +1,18 @@
 # PCB Motion
 
-[English](README.en.md) · [完整样片](docs/orbit.mp4) · [运行指南](references/workflow.md) · [分镜参数](references/storyboard.md) · [贡献指南](CONTRIBUTING.md)
+[English](README.en.md) · [完整样片下载](docs/orbit.mp4) · [运行指南](references/workflow.md) · [分镜参数](references/storyboard.md) · [贡献指南](CONTRIBUTING.md)
 
 把 PCB 工程做成一段 40 秒以内的展示视频。镜头跟着红蓝走线穿过焊盘与过孔，拉回整板，再切入铜层展开、器件落板、翻面和锡面扫光。可作为 Codex Skill 使用，也可以直接从命令行运行。
 
-[![Orbit 双面板示例，从布线、分层、背面贴装、连续翻板到正面成板。点击查看完整视频](docs/orbit.jpg)](docs/orbit.mp4)
+### 动画预览
 
-**[播放 Orbit 样片](docs/orbit.mp4)**　33.50 秒 · 纯画面 · 背面 9 件 → 连续翻板 → 正面 11 件 · 20/20 个合成模型匹配。仓库内提供 720p 预览，原始渲染为 1080p、30 fps。示例板与 STEP 由[生成器](examples/make_demo.py)创建，仅用于演示和测试。
+| 二维走线 | 背面贴装 | 翻板与正面贴装 |
+| :---: | :---: | :---: |
+| ![红蓝走线动画](docs/routing.gif) | ![背面元件贴装动画](docs/assembly.gif) | ![翻板与正面贴装动画](docs/flip.gif) |
 
-**默认成片只有画面。** 自动分镜和三维镜头沿用 130 BPM 的节奏，正面整板展示后接一次 [GPT-6.3 Astra 黑底片尾](assets/astra.png)，片尾计入 40 秒上限。样片和默认导出的 MP4 均无音频轨道。
+[下载完整 Orbit 样片](docs/orbit.mp4) · 33.50 秒 · 无声 · 背面 9 件，正面 11 件，20 个合成器件模型全部匹配。示例板与 STEP 由[生成器](examples/make_demo.py)创建，仅用于演示和测试。
+
+**默认成片只有画面。** 自动分镜和三维镜头沿用 130 BPM 的节奏，正面整板展示后接一次 [GPT-6.3 Astra 黑底片尾](assets/astra.png)，片尾计入 40 秒上限。
 
 ## 先选一条路径
 

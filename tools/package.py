@@ -22,6 +22,9 @@ ASSETS = {
     "examples/demo.step",
     "docs/orbit.jpg",
     "docs/orbit.mp4",
+    "docs/routing.gif",
+    "docs/assembly.gif",
+    "docs/flip.gif",
 }
 
 

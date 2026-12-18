@@ -1,12 +1,16 @@
 # PCB Motion
 
-[中文版](README.md) · [Watch the demo](docs/orbit.mp4) · [Example shot list](examples/plan.json)
+[中文版](README.md) · [Download the demo](docs/orbit.mp4) · [Example shot list](examples/plan.json)
 
 Turn a board layout into a short video. Follow routed nets across pads and vias, reveal the copper stack, watch components land and finish with a sweep across the assembled PCB. Run the scripts directly or install the folder as a Codex Skill.
 
-[![Routing, exploded layers, back assembly, a continuous flip and the finished front](docs/orbit.jpg)](docs/orbit.mp4)
+### Animation previews
 
-The [Orbit sample](docs/orbit.mp4) runs for 33.50 seconds. Its 20 components and matching STEP groups come from a [synthetic test fixture](examples/make_demo.py). The repository preview is 720p, rendered originally at 1080p and 30 fps. The fixture is for software testing only.
+| Trace routing | Back-side assembly | Flip and front-side assembly |
+| :---: | :---: | :---: |
+| ![Trace routing animation](docs/routing.gif) | ![Back-side component assembly](docs/assembly.gif) | ![Board flip and front-side assembly](docs/flip.gif) |
+
+[Download the complete Orbit sample](docs/orbit.mp4). The silent, 33.50-second video uses 20 components and matching STEP groups from a [synthetic test fixture](examples/make_demo.py).
 
 ## Quick start
 

@@ -14,8 +14,11 @@ SKILL.md
 THIRD_PARTY_NOTICES.md
 agents/openai.yaml
 assets/astra.png
+docs/assembly.gif
+docs/flip.gif
 docs/orbit.jpg
 docs/orbit.mp4
+docs/routing.gif
 examples/demo.epro
 examples/demo.step
 examples/make_demo.py
