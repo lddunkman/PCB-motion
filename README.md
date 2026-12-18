@@ -14,6 +14,14 @@
 
 **默认成片只有画面。** 自动分镜和三维镜头沿用 130 BPM 的节奏，正面整板展示后接一次 [GPT-6.3 Astra 黑底片尾](assets/astra.png)，片尾计入 40 秒上限。
 
+## 安装 Skill
+
+将项目链接发给支持 GitHub 的 Codex 或其他 AI 助手，让它安装并检查依赖。例如：
+
+> 请从 https://github.com/lddunkman/PCB-motion 安装 pcb-motion Skill。请保留已有同名版本，检查运行依赖，并用项目自带示例验证安装。
+
+安装完成后，在新对话中说“用 $pcb-motion 把当前 PCB 做成视频”。完整三维渲染目前支持 Windows x64，首次配置运行库和浏览器可能需要联网。安装 Skill 后还需要准备运行依赖。
+
 ## 先选一条路径
 
 | 你有的输入 | 可以做什么 | 需要什么 |
@@ -100,7 +108,9 @@ python scripts/motion.py work/capture/current.pcb.json --auto-plan --explode-lay
 
 ## 作为 Codex Skill 使用
 
-将完整 `pcb-motion` 文件夹放入项目的 `.agents/skills/`，或者个人目录 `~/.agents/skills/`。确保路径是 `.agents/skills/pcb-motion/SKILL.md`，不要只复制一个 Markdown 文件。按上方步骤准备依赖。已有同名定制版时先保留原目录，在独立测试项目验证新版本。参见 [Codex 技能指南](https://learn.chatgpt.com/docs/build-skills)。
+将完整 `pcb-motion` 文件夹放入项目的 `.agents/skills/`，或者个人目录 `~/.agents/skills/`。确保 `SKILL.md`、脚本和资源一起安装，不要只复制 Markdown 文件。已有同名定制版时先保留原目录。参见 [Codex 技能指南](https://learn.chatgpt.com/docs/build-skills)。
+
+Codex 的 `skill-installer` 可安装仓库根目录的 Skill。让 AI 助手使用根路径 `.` 和安装名称 `pcb-motion` 即可。运行依赖和首次 3D 环境配置见前文。
 
 > 用 $pcb-motion 把当前打开的嘉立创 PCB 做成展示视频。用深灰侧光和铜层展开，按实际器件数判断双面，40 秒以内，先检查模型覆盖和转场。
 

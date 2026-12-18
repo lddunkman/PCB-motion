@@ -12,6 +12,16 @@ Turn a board layout into a short video. Follow routed nets across pads and vias,
 
 [Download the complete Orbit sample](docs/orbit.mp4). The silent, 33.50-second video uses 20 components and matching STEP groups from a [synthetic test fixture](examples/make_demo.py).
 
+## Install the Skill with an AI assistant
+
+Send the repository link to Codex or another AI assistant that can access GitHub. For example:
+
+> Install the pcb-motion Skill from https://github.com/lddunkman/PCB-motion, preserve any existing version, check the dependencies, and verify the installation with the included example.
+
+After installation, start a new conversation and ask to use `$pcb-motion` with your PCB. Full 3D rendering currently supports Windows x64. First-time setup may need internet access for the runtime and browser. Installing the Skill alone does not automatically install all dependencies.
+
+For the Codex `skill-installer`, ask the assistant to use the repository-root path `.` and the installation name `pcb-motion`.
+
 ## Quick start
 
 Run from the repository root in an isolated Python 3.10–3.12 environment. Install FFmpeg with libx264 and ffprobe on PATH. If ffprobe is unavailable, install PyAV with `python -m pip install av`.
